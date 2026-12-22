@@ -1,7 +1,13 @@
 {
-  "updated_at": "2026-12-22T00:23+09:00",
+  "updated_at": "2026-12-22T15:44+09:00",
   "source": "https://news.google.com/rss/search?q=%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80+%EC%B2%AD%EB%A0%B4+OR+%EA%B3%B5%EC%A7%81%EC%9E%90+%EB%B6%80%ED%8C%A8+OR+%EA%B3%B5%EC%A7%81%EC%9C%A4%EB%A6%AC&hl=ko&gl=KR&ceid=KR%3Ako",
   "items": [
+    {
+      "title": "금천구, ‘2년 연속’ 종합청렴도 평가 2등급 - 열린뉴스통신",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45OU9ncWtVcWlaRHR1RW5TRllGY3VjM0JNT3l3czlmbElIWTAtRzFkd3pzcTctUEZFLVFEYW4xbVF4UW9RMS14VUpPY1NEY29YSm9jUlhEWkd1aDVTdjBVUjZDM3M?oc=5",
+      "date": "Mon, 21 Dec 2026 00:07:02 GMT",
+      "source": "열린뉴스통신"
+    },
     {
       "title": "[사설] 자신에게 관대한 정치인들, 공직윤리를 말할 자격 있나 > 뉴스 - 천안신문",
       "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE50Z191aFk2dEthMHNNV2tmNEdyVDBpSGlIdTlUVDN6cDdsNmY5ZW1GellrNG9ORm1laEw1MldFSGVNeU0?oc=5",
@@ -54,12 +60,6 @@
       "title": "여주시, 2026년 종합청렴도 2등급 회복…최근 5년간 4차례 우수등급 달성 - 중부시사신문",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EVVV4cHpaTVlCWC0tQTFybUgwaHNrang5akEzOGZSajJicG5tQ1B4eVZBVHBuUTY2YUd0NFVDeDZxTS1UY3EzbFlUa1NVVkUwbmJBczMyV3d6TmNMR2lwOFBWSQ?oc=5",
       "date": "Wed, 16 Dec 2026 03:30:44 GMT",
-      "source": "중부시사신문"
-    },
-    {
-      "title": "광명시, 권익위 종합청렴도 평가 2년 연속 '2등급' 달성 - 중부시사신문",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE80RGZFd0VzLWZ0cWlXWi1GcUhKWFVqa2FiWnNrQVZOS21fSE4tN0kxYWh2UWVyeGU5djJCRXhmYV83aWk0LUc5OERUWjdQd2JyUFFEejBFN1JiMHpicUFiV20yVQ?oc=5",
-      "date": "Tue, 15 Dec 2026 23:11:39 GMT",
       "source": "중부시사신문"
     }
   ]
