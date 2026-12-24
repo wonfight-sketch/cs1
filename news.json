@@ -1,13 +1,7 @@
 {
-  "updated_at": "2026-12-24T15:05+09:00",
+  "updated_at": "2026-12-24T22:53+09:00",
   "source": "https://news.google.com/rss/search?q=%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80+%EC%B2%AD%EB%A0%B4+OR+%EA%B3%B5%EC%A7%81%EC%9E%90+%EB%B6%80%ED%8C%A8+OR+%EA%B3%B5%EC%A7%81%EC%9C%A4%EB%A6%AC&hl=ko&gl=KR&ceid=KR%3Ako",
   "items": [
-    {
-      "title": "대구 동구, ‘자율적 내부통제 운영’ 행안부 장관 표창 - 경상매일신문",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aN1pIUzBscUNHc01jZU1Fd0xYMXVzR2FrRWxhRWNKY3hORm5DRUhqTExwQ2pMQVA0VG8tWElnVnlVZmZvSzFTTUR6a2JMVmwwZkhVM2QtanZkNUlfOGNj?oc=5",
-      "date": "Tue, 22 Dec 2026 06:26:31 GMT",
-      "source": "경상매일신문"
-    },
     {
       "title": "[사설] 자신에게 관대한 정치인들, 공직윤리를 말할 자격 있나 > 뉴스 - 천안신문",
       "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE50Z191aFk2dEthMHNNV2tmNEdyVDBpSGlIdTlUVDN6cDdsNmY5ZW1GellrNG9ORm1laEw1MldFSGVNeU0?oc=5",
@@ -19,6 +13,12 @@
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DRDBLaXVzZHh1MnpDU3RjbWZQVVMzSEMxUklKU1NkT29FdktVMU5jQ3ZYNy1pVGJtTnB5NFhRNVZpSXVfUzl6TmdYR0FOeTA?oc=5",
       "date": "Thu, 17 Dec 2026 08:00:00 GMT",
       "source": "포천신문"
+    },
+    {
+      "title": "인천 남동구, 청렴도 두 단계 상승·마을기업 정책 우수…행정·지역경제 성과 인정 - 에너지경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NNzJ4QWpNZ0I1emRnTGhUV3pydUJlaDRBbTROZ3dzX1pPRG5xend4OUF2MXV5WEU5TDlMcHFKR1VfR2FydVktNUtKR0kzR3B1b2hKYVJPdFJweUE?oc=5",
+      "date": "Wed, 16 Dec 2026 21:32:55 GMT",
+      "source": "에너지경제신문"
     },
     {
       "title": "[동그라미 만평] 하필이면 왜 지금, 공수처 개편인가. - 굿모닝충청",
@@ -39,12 +39,6 @@
       "source": "경기일보"
     },
     {
-      "title": "광명시, 권익위 종합청렴도 평가 2년 연속 '2등급' 달성 - 중부시사신문",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE80RGZFd0VzLWZ0cWlXWi1GcUhKWFVqa2FiWnNrQVZOS21fSE4tN0kxYWh2UWVyeGU5djJCRXhmYV83aWk0LUc5OERUWjdQd2JyUFFEejBFN1JiMHpicUFiV20yVQ?oc=5",
-      "date": "Tue, 15 Dec 2026 23:11:39 GMT",
-      "source": "중부시사신문"
-    },
-    {
       "title": "경남도의회, 종합청렴도 2등급… 3년 연속 광역의회 상위권 유지 - 누리일보",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xam9RMHR1XzRzYW5HVGhKeHVtcjB5VGx1SEtNWUNJb0diNkJLWlM4STlicFM2RlhfdW9Eby1tMnI0ck93M3NiYktpcVpwREx1QWEzSGs0VFRtWGJE?oc=5",
       "date": "Tue, 15 Dec 2026 06:31:28 GMT",
@@ -61,6 +55,12 @@
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WaVdINmYtZVZ5SVRUNVNrb1k1b3BOekNFVUktc2FOSWs2NVhteWs4Q0oyVmx4bWo1MFVJeFpMUEdkdnNPNjRrcVNWRUZDRVVUVjEwS1h5cklfbzFRazc1TNIBeEFVX3lxTFBXLUtLS29xRjJHMWRsVUVxNXpBUzE4SUhSMmVEYmpxQzFHRFpHeFluSkxKUDRwdEJWOUktcWw3eThnZDJOLVQ0aEVMcFgzaUloRmIybnR1YmNVQ2JFS3NDSjBwX0xRQWc0NWtJWm9iQnFIRVhkRnlDaA?oc=5",
       "date": "Tue, 15 Dec 2026 06:22:28 GMT",
       "source": "뉴시스"
+    },
+    {
+      "title": "성남시, 국민권익위원회 청렴도 평가 2년 연속 ‘2등급’ 달성 - 중부시사신문",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvY0ZrQXVvRnA0R0Y3b0U2UkdQZ1EydS1oVXEySE1wcURQYk5MQ09jVWFaUHlkUUpwa0VhNEgxYjdSV3Eyc1dtc1RZTVB0bDRTOTZXaVlSTzVlMDdHZmM4Z3J1QQ?oc=5",
+      "date": "Tue, 15 Dec 2026 05:10:38 GMT",
+      "source": "중부시사신문"
     }
   ]
 }
