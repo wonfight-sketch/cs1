@@ -1,7 +1,13 @@
 {
-  "updated_at": "2026-12-25T15:00+09:00",
+  "updated_at": "2026-12-25T22:48+09:00",
   "source": "https://news.google.com/rss/search?q=%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80+%EC%B2%AD%EB%A0%B4+OR+%EA%B3%B5%EC%A7%81%EC%9E%90+%EB%B6%80%ED%8C%A8+OR+%EA%B3%B5%EC%A7%81%EC%9C%A4%EB%A6%AC&hl=ko&gl=KR&ceid=KR%3Ako",
   "items": [
+    {
+      "title": "[사설] 자신에게 관대한 정치인들, 공직윤리를 말할 자격 있나 > 뉴스 - 천안신문",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE50Z191aFk2dEthMHNNV2tmNEdyVDBpSGlIdTlUVDN6cDdsNmY5ZW1GellrNG9ORm1laEw1MldFSGVNeU0?oc=5",
+      "date": "Sun, 20 Dec 2026 02:22:38 GMT",
+      "source": "천안신문"
+    },
     {
       "title": "포천시, 국민권익위 종합청렴도 평가 ‘우수기관’ 재달성 - 포천신문",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DRDBLaXVzZHh1MnpDU3RjbWZQVVMzSEMxUklKU1NkT29FdktVMU5jQ3ZYNy1pVGJtTnB5NFhRNVZpSXVfUzl6TmdYR0FOeTA?oc=5",
@@ -55,12 +61,6 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XTml1elE5UWNsMUk3SlM2c3F2TTYtYml4Q2ppTmViM201cV9UOHlwZG96RnBEXzNvNHFQZkMzaWdiTEt4S3VKNHZLaUdMZXF4YzVJWExrWFl5OTNUaTljR0ZCbmZZczUzVDF6cQ?oc=5",
       "date": "Fri, 11 Dec 2026 08:00:00 GMT",
       "source": "Mofa.go.kr"
-    },
-    {
-      "title": "한준호 ‘거짓말 논란’에 소환된 李…“거짓말, 부정부패·무능보다 위험” - 에너지경제신문",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KMlo4WjBmd0h0QXgzdlpCek4wajhUTU45eXUzM1pIRVlDU2hrLW9veEN6bnlXTVV6N0s2azJORkV3eFVlOGF5cDZjU3gwS0VJUGVTZ01xLW5iSzA?oc=5",
-      "date": "Fri, 11 Dec 2026 07:42:05 GMT",
-      "source": "에너지경제신문"
     }
   ]
 }
