@@ -1,13 +1,7 @@
 {
-  "updated_at": "2026-12-24T22:53+09:00",
+  "updated_at": "2026-12-25T15:00+09:00",
   "source": "https://news.google.com/rss/search?q=%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80+%EC%B2%AD%EB%A0%B4+OR+%EA%B3%B5%EC%A7%81%EC%9E%90+%EB%B6%80%ED%8C%A8+OR+%EA%B3%B5%EC%A7%81%EC%9C%A4%EB%A6%AC&hl=ko&gl=KR&ceid=KR%3Ako",
   "items": [
-    {
-      "title": "[사설] 자신에게 관대한 정치인들, 공직윤리를 말할 자격 있나 > 뉴스 - 천안신문",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE50Z191aFk2dEthMHNNV2tmNEdyVDBpSGlIdTlUVDN6cDdsNmY5ZW1GellrNG9ORm1laEw1MldFSGVNeU0?oc=5",
-      "date": "Sun, 20 Dec 2026 02:22:38 GMT",
-      "source": "천안신문"
-    },
     {
       "title": "포천시, 국민권익위 종합청렴도 평가 ‘우수기관’ 재달성 - 포천신문",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DRDBLaXVzZHh1MnpDU3RjbWZQVVMzSEMxUklKU1NkT29FdktVMU5jQ3ZYNy1pVGJtTnB5NFhRNVZpSXVfUzl6TmdYR0FOeTA?oc=5",
@@ -21,34 +15,22 @@
       "source": "에너지경제신문"
     },
     {
-      "title": "[동그라미 만평] 하필이면 왜 지금, 공수처 개편인가. - 굿모닝충청",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYMGFNc2dGVGF6MHdsdExSeDNlSy04RTN3dm5fMnMtZzRqRElqWmJzMVFkZWJKRzRKUHZ1bUk2bU9RNDJmNWI0QTl0UWpjNzd3Q042dF9aWjI1bURYd3BOckU4X0hSSkIySHZBWUtXb056QQ?oc=5",
-      "date": "Wed, 16 Dec 2026 21:00:00 GMT",
-      "source": "굿모닝충청"
-    },
-    {
       "title": "[순창소식]군 공공기관 청렴도 2등급…도내 최고 등 - 뉴시스",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9leW56LVZMNzA2WFBFX0dSODVsTTRiLTRYUDkxQzV6RHdlOGY5OG05cEZqcV9pVExJLWtlWnYxcW54b3ItcHpNX01rTVV6b19QT1Q0WFVjVzlNYi0xZ0xrWdIBeEFVX3lxTE5HeHp3NE5sUnlpZURaakpMNjg4MEVwRzdyVDIzcERRWFNoM1JFbmZjN01nSjFXWEZCSTh6NGc1TXdsdmJ4NzVVbFFhdXN0MGM0NG5zYTBYbE42UHBtQnpvT3lwcEVyeG9JM3Jya1RlSWlkaTJHWXM1bQ?oc=5",
       "date": "Wed, 16 Dec 2026 07:48:03 GMT",
       "source": "뉴시스"
     },
     {
-      "title": "양평군, 종합청렴도 2등급 달성… ‘청렴체감도’ 1단계 상승 견인 - 경기일보",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GMXJSbzl2MHB2X3g1OGwySVdlT1lMelB5SjRsSlVJeF9xaDE5dzNfaWRabnFfTFA1aE4wb19TMHRiSUV2N0RNdV85SktvN1pnSzNSRGRmV0VnOWs?oc=5",
-      "date": "Wed, 16 Dec 2026 07:07:04 GMT",
-      "source": "경기일보"
+      "title": "충남도, 종합청렴도 9년 만에 1등급…AI 행정 혁신상도 받아 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04NkJlUG1Pem00RTFISjhxUVFkamlHNlJ4djZQWkxLZVFZUjVEUEthZHlrbXJYdFZhMkVodXcxVlktYmI2aXJ1amdKRlZzNkpHNm5jbG9DRjc5eUXSAWBBVV95cUxPTUZKa2dmTVFfUUVIQWllck5nQTRTWExpVzdfZkJCdlNMVGlEM0UteDFORGw2VmNKeFNVcThZQ2E5LVJsLUc1bFhsM21wXy11djZMYktOcTIzN09oc0dPc1U?oc=5",
+      "date": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "source": "연합뉴스"
     },
     {
       "title": "경남도의회, 종합청렴도 2등급… 3년 연속 광역의회 상위권 유지 - 누리일보",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xam9RMHR1XzRzYW5HVGhKeHVtcjB5VGx1SEtNWUNJb0diNkJLWlM4STlicFM2RlhfdW9Eby1tMnI0ck93M3NiYktpcVpwREx1QWEzSGs0VFRtWGJE?oc=5",
       "date": "Tue, 15 Dec 2026 06:31:28 GMT",
       "source": "누리일보"
-    },
-    {
-      "title": "충남도, 종합청렴도 9년 만에 1등급…AI 행정 혁신상도 받아 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04NkJlUG1Pem00RTFISjhxUVFkamlHNlJ4djZQWkxLZVFZUjVEUEthZHlrbXJYdFZhMkVodXcxVlktYmI2aXJ1amdKRlZzNkpHNm5jbG9DRjc5eUXSAWBBVV95cUxPTUZKa2dmTVFfUUVIQWllck5nQTRTWExpVzdfZkJCdlNMVGlEM0UteDFORGw2VmNKeFNVcThZQ2E5LVJsLUc1bFhsM21wXy11djZMYktOcTIzN09oc0dPc1U?oc=5",
-      "date": "Tue, 15 Dec 2026 06:28:35 GMT",
-      "source": "연합뉴스"
     },
     {
       "title": "경남도의회, 권익위 종합청렴도 평가 2등급…3년 연속 상위권 - 뉴시스",
@@ -61,6 +43,24 @@
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvY0ZrQXVvRnA0R0Y3b0U2UkdQZ1EydS1oVXEySE1wcURQYk5MQ09jVWFaUHlkUUpwa0VhNEgxYjdSV3Eyc1dtc1RZTVB0bDRTOTZXaVlSTzVlMDdHZmM4Z3J1QQ?oc=5",
       "date": "Tue, 15 Dec 2026 05:10:38 GMT",
       "source": "중부시사신문"
+    },
+    {
+      "title": "사과와 변명으로 무너진 인사청문회, 공직자의 정직성이 먼저다 - 열린정책뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNTDBUZUN4ckIwXzNIV0JEaVNrYWVBdVFMZkhodWEtN3otemZDYXVIbXRTN2lGWmxOYXZyQlBnY2hrNGFpemdZWjBYVXBrc2pkTi10RlhQNEh4c3piZllEQm96TDRPRTlqb0xV?oc=5",
+      "date": "Sun, 13 Dec 2026 08:00:00 GMT",
+      "source": "열린정책뉴스"
+    },
+    {
+      "title": "장서익 대사, 2026년 공관 청렴·부패방지 교육 개최 상세보기|공관주요활동 | 주코트디부아르 대한민국 대사관 - Mofa.go.kr",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XTml1elE5UWNsMUk3SlM2c3F2TTYtYml4Q2ppTmViM201cV9UOHlwZG96RnBEXzNvNHFQZkMzaWdiTEt4S3VKNHZLaUdMZXF4YzVJWExrWFl5OTNUaTljR0ZCbmZZczUzVDF6cQ?oc=5",
+      "date": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "source": "Mofa.go.kr"
+    },
+    {
+      "title": "한준호 ‘거짓말 논란’에 소환된 李…“거짓말, 부정부패·무능보다 위험” - 에너지경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KMlo4WjBmd0h0QXgzdlpCek4wajhUTU45eXUzM1pIRVlDU2hrLW9veEN6bnlXTVV6N0s2azJORkV3eFVlOGF5cDZjU3gwS0VJUGVTZ01xLW5iSzA?oc=5",
+      "date": "Fri, 11 Dec 2026 07:42:05 GMT",
+      "source": "에너지경제신문"
     }
   ]
 }
